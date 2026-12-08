@@ -166,7 +166,8 @@ nav { display:flex; align-items:center; gap:1.8rem; }
 
 
 
-nav a {
+nav a,
+nav .nav-walk-in {
 
 
 
@@ -186,27 +187,7 @@ nav a:hover { color:var(--white); }
 
 
 
-.nav-cta {
-
-
-
-  border:1px solid rgba(255,255,255,.45);
-
-
-
-  padding:.42rem 1.05rem; transition:all .2s!important;
-
-
-
-  color:var(--white)!important;
-
-
-
-}
-
-
-
-.nav-cta:hover { background:rgba(255,255,255,.15)!important; border-color:var(--white)!important; }
+nav .nav-walk-in { white-space:nowrap; }
 
 
 
@@ -262,7 +243,8 @@ nav a:hover { color:var(--white); }
 
 
 
-.mobile-nav a {
+.mobile-nav a,
+.mobile-nav .nav-walk-in {
 
 
 
@@ -282,7 +264,7 @@ nav a:hover { color:var(--white); }
 
 
 
-.mobile-nav a:last-child { border-bottom:none; color:var(--accent-pale); font-weight:600; }
+.mobile-nav .nav-walk-in { border-bottom:none; }
 
 
 
