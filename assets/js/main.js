@@ -113,3 +113,9 @@ document.querySelectorAll('.rail-controls').forEach(controls => {
   window.addEventListener('resize', update);
   update();
 });
+
+const holidayHours = document.querySelector('[data-holiday-hours-until]');
+if (holidayHours && Date.now() >= Date.parse(holidayHours.dataset.holidayHoursUntil)) {
+  holidayHours.remove();
+  document.querySelectorAll('[data-holiday-hours-link]').forEach(link => link.remove());
+}

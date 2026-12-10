@@ -1660,3 +1660,39 @@ button:focus-visible,a:focus-visible { outline:3px solid var(--accent-pale); out
 .barber-profile .work-gallery .comparison-photo img { object-position:center; }
 
 .home-page #rolunk { padding-top:24px; }
+
+/* Holiday hours notice */
+.wrap.holiday-hours { padding-top:clamp(1rem, 3vw, 2rem); padding-bottom:clamp(1rem, 3vw, 2rem); }
+
+.holiday-hours-panel {
+  display:grid;
+  grid-template-columns:minmax(0, 1fr) minmax(0, 1.4fr);
+  align-items:start;
+  gap:1.5rem 2rem;
+  padding:clamp(1rem, 3vw, 1.75rem);
+  background:var(--cream);
+  border-left:2px solid var(--accent-pale);
+}
+
+.holiday-hours-panel .s-title { font-size:clamp(1.45rem, 3vw, 2rem); }
+
+.holiday-hours-schedule > div {
+  display:grid;
+  grid-template-columns:minmax(0, 1fr) minmax(0, 1fr);
+  gap:.35rem 1rem;
+  padding:.4rem 0;
+  border-bottom:1px solid var(--g1);
+}
+
+.holiday-hours-schedule > div:first-child { padding-top:0; }
+.holiday-hours-schedule > div:last-child { padding-bottom:0; border-bottom:0; }
+.holiday-hours-schedule dt { font-weight:600; }
+.hero-info-item .holiday-hours-link, .contact-holiday-hours-link {
+  text-decoration:underline;
+  text-underline-offset:.2em;
+}
+.contact-holiday-hours-link { display:inline-block; margin-bottom:.45rem; color:var(--accent); }
+
+@media (max-width:680px) {
+  .holiday-hours-panel { grid-template-columns:1fr; gap:.85rem; }
+}
